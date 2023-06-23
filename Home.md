@@ -5,4 +5,4 @@ Welcome to the Team1502 wiki!
 * [Programming Mentor Overview](overview)
 
 # PROPOSALS
-* [Hardware Configuration Control](proposals/configuration)
+* [Hardware Configuration Control](configuration)
