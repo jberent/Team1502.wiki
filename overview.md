@@ -84,7 +84,7 @@ Include coding where appropriate and demonstration when possible
 find out why they are in this department, what do they like, interests
 pair program vs. pair test
 give responsibilities to individuals, pairs, groups
-* team lead(s)  - reports to Mentor (Facilitator, Coordinator)
+* team lead(s) - reports to Mentor (Facilitator, Coordinator)
 * configuration lead (robot platform configuration(s)) - works with Controls
 * status lead - 
 * test lead - reports to lead

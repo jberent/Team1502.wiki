@@ -1,6 +1,6 @@
-# Programming Department
+# Programming Team
 
-* Structure of Department
+* Structure of Team
     * Personnel
         * Leads - planning, assignments
         * Programmers - tasks, observing, reporting
@@ -9,14 +9,20 @@
         * Leads-to-Programmers (Tasks)
         * Leads-to-Mentors (Status)
     * Communication (Inter-Dept.)
-        * Leads-to-Leads (Coordinating)
+        * Leads-to-Leads (Coordinating) e.g., Electronics
         * Mentors-to-Mentors (Status)
-    * Responsibilities
+    * Student Responsibilities
+        * Know the GAME RULES
+        * [Leads] FRC Updates
+    * Mentor Responsibilities
+        * Organize, encourage, guide
+        * Document
 
-* Off-Season
+* Off-Season (May - August)
     * Community Bot Projects
     * Programming Workshops
-* Pre-Season
+
+* Team Building Season (Sep-Dec)
     * Onboarding
         * Tools
             * Laptops
@@ -25,7 +31,7 @@
             * git
             * java
     * Robot Bootcamp
-        * Informational Series
+        * [Informational Series](overview#Informational-Series)
             * Demos
         * Instructional Series
             * Anatomy of a Robot
@@ -35,9 +41,21 @@
             * Codespaces
             * Robot/Component Projects
             * Code Escape - Team building
+    * Ready-For-Competition
+        * April Tag tracking
+        * Path Planning
+        * Swerve Drive, Tank drive, etc?
+* Competition Season (Jan-May)
+    * Sprints
+    * Analyze scoring efficiency
+    * Optimize for victory
 
-# Goals
-Also need to determine how our tools and processes support these goals
+# Programming Goals
+Prepare during pre-season so that we don't need to invent anything big for the game.
+
+Also need to determine how our tools and processes support these goals.
+
+# Programmer Goals
 
 ## Programmer Engagement
 * Work in pairs, small teams
@@ -49,6 +67,7 @@ Also need to determine how our tools and processes support these goals
 * Reduce process friction
 * Work with other groups
 * learn how do the things others do for you
+* Nobody quits and everyone wants to return next season
 
 ## Professional Growth
 * Introduction to industry standard practices
