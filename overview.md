@@ -105,8 +105,12 @@ FRC programming is like industrial programming because reliability, reproducibil
     * use lights/LEDs (or other visuals that can be recorded) to indicate what the program is doing on the robot while doing autonomous or making decisions, etc.
 
 ## rough plan
-(since they seem to think of branches as similar to google drive folders)
-make git worktrees so there actually is folders of different branches
+<details><summary>Use worktrees to make branches visible</summary>
+ students new to git tend to think of branches as similar to google drive folders
+</details>
+
+### worktrees
+make git worktrees so there are actually folders for different branches
 * robot/base -- a basic base of all robot
 * robot/main (or robot/1502 or whatever) -- at some point our competition bot
 * robot/dev -- a combination all robot subsystems

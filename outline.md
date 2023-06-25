@@ -33,7 +33,7 @@
     * Robot Bootcamp
         * [Informational Series](overview#Informational-Series)
             * Demos
-        * Instructional Series
+        * [Instructional Series](overview#instructional-series)
             * Anatomy of a Robot
             * Anatomy of a Robot Program
             * DevOps
