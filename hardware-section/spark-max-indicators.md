@@ -4,7 +4,7 @@
 Operating Mode | Idle Mode | State | Color/Pattern | Graphic
 ---|---|---|---|---
 Brushed     | Brake  | No Signal | Blue Blink | ![blue blink](hardware-section/spark-max/brushed-no-signal-brake.webp)
-.           |        | Valid Signal | Blue Solid | ![blue solid](wiki/hardware-section/spark-max/blue.webp)
+.           |        | Valid Signal | Blue Solid | ![blue solid](hardware-section/spark-max/blue.webp)
 .           | Coast  | No Signal | Yellow Blink | ![yellow blink](hardware-section/spark-max/brushed-no-signal-coast.webp)
 .           |        | Valid Signal | Yellow Solid | ![yellow solid](hardware-section/spark-max/yellow.webp)
 Brushless   | Brake  | No Signal | Cyan Blink | ![cyan blink](hardware-section/spark-max/brushless-no-signal-brake.webp)
