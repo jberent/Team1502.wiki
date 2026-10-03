@@ -1,3 +1,6 @@
+[motors](https://github.com/jberent/Team1502/wiki/hardware/motors.md)
+[motors](motors.md)
+
 # radio
 [Radio -- WPILib](https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-3/radio-programming.html)
 
