@@ -4,15 +4,15 @@
 2. Start VSCode
 3. Click on the REPO icon or the "Clone Git Repository" link on the "Get Started" page
   a. Click `Clone Repository` button if needed
-  ![VSCode clone](vscode-images/howtoclone.png "VSCode start clone")
+  ![VSCode clone](coding/vscode-images/howtoclone.png "VSCode start clone")
 4. Paste the url `https://github.com/frcteam1502/GAME.git` into the input field, press enter
-   ![VSCode url go](vscode-images/howtoclonego.png "VSCode paste url and go")
+   ![VSCode url go](coding/vscode-images/howtoclonego.png "VSCode paste url and go")
 5. Select the root folder that the new git repository will go into, e.g. select "repos" and the clone will go into "repos\GAME"
 
 # Start a New Project with WPILib
 * Find and click on <W> logo, or press `ctrl+shift+P` and type "wpi" to filter on WPILib commands
 * Select "WPILib: Create a new project"
-* Fill in the information, e.g., ![WPILib: Create a new project of type Command Skeleton](vscode-images/new-project.png)
+* Fill in the information, e.g., ![WPILib: Create a new project of type Command Skeleton](coding/vscode-images/new-project.png)
 
 # git init
 If using git, 
