@@ -1,7 +1,7 @@
 # Motors
 
 Motor | Type | P/N | Notes
----|---|---
+---|---|---|---
 NEO | brushless | REV-21-1650 | round shaft (keyed) 
 NEO 550 | brushless |  | hex shaft, encoder info
 

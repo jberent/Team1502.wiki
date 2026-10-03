@@ -1,5 +1,12 @@
-[motors](https://github.com/jberent/Team1502/wiki/hardware/motors)
-[motors](motors)
+
+# HARDWARE
+* [Motors](motors) - Information about motors and motor-controllers used in FRC
+* [Chains](chains) - Information about the use of chains
+* [Pneumatics](pneumatics) - Information about the use of pneumatic systems
+* [Control System](roboRIO) - Information about the robot control system
+
+# DIAGNOSTICS
+* [SparkMAX](spark-max-indicators) - Spark MAX motor controller indicators
 
 # radio
 [Radio -- WPILib](https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-3/radio-programming.html)
