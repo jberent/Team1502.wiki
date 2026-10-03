@@ -8,6 +8,7 @@ Welcome to the Team1502 wiki!
 
 # Hardware
 * [Diagnostics](hardware/spark-max-indicators)
+* [Diagnostics](hardware/spark-max-indicators.md)
 
 # PLANS
 * [Programming Mentor Outline](outline)
