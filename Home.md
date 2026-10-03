@@ -2,7 +2,7 @@ Welcome to the Team1502 wiki!
 
 
 # Coding
-* [Requirements](requirements)
+* [Requirements Document](Requirements-Document)
 * [Coding](coding)
 * [Tools](tools)
 
