@@ -3,12 +3,12 @@ Welcome to the Team1502 wiki!
 
 # Coding
 * [Requirements](requirements)
-* [Coding](coding/coding)
-* [Tools](coding/tools)
+* [Coding](coding-section/coding)
+* [Tools](coding-section/tools)
 
 # Hardware
-* [Diagnostics](hardware/spark-max-indicators)
-* [Diagnostics](hardware/spark-max-indicators.md)
+* [Parts](hardware-section/hardware)
+* [Diagnostics](hardware-section/spark-max-indicators)
 
 # PLANS
 * [Programming Mentor Outline](outline)

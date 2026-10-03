@@ -12,13 +12,13 @@
 
 # SOURCE CONTROL
 1. REQUIREMEMT: Maintain a source repository with revision history
-1. REQUIREMEMT: ['git'](coding/Source-Control#git) shall be our source control system
-1. REQUIREMEMT: ['GitHub'](coding/Source-Control#github-integration) shall host our source control repository
+1. REQUIREMEMT: ['git'](coding-section/Source-Control#git) shall be our source control system
+1. REQUIREMEMT: ['GitHub'](coding-section/Source-Control#github-integration) shall host our source control repository
 1. REQUIREMEMT: The current branch and commit shall be recorded on the robot and in the data when being deployed
 
 # ROBOT CODE
-1. REQUIREMENT: WPI's version of [Visual Studio Code](coding/wpilib/wpilib#wpilib-vscode) ("vscode") shall be our code editor 
-1. REQUIREMENT: WPI's version of [Visual Studio Code](coding/coding#getting-started-with-vscode) ("vscode") shall be our code editor 
+1. REQUIREMENT: WPI's version of [Visual Studio Code](coding-section/wpilib/wpilib#wpilib-vscode) ("vscode") shall be our code editor 
+1. REQUIREMENT: WPI's version of [Visual Studio Code](coding-section/coding#getting-started-with-vscode) ("vscode") shall be our code editor 
 1. REQUIREMEMT: Robot code shall contain a [Robot Configuration](proposals/configuration)
 1. REQUIREMEMT: Robot code shall be tested
 1. REQUIREMEMT: Robot code shall run the 'periodic' in less than 20ms
@@ -48,7 +48,7 @@
 ```
 
 ## Java
-1. REQUIREMEMT: [Java](coding/java) shall be our robot programming language
+1. REQUIREMEMT: [Java](coding-section/java) shall be our robot programming language
 1. REQUIREMEMT: Robot code shall follow Java programming conventions
 1. REQUIREMEMT: Robot code shall be formatted properly to enhance readability and ease code inspection
 1. REQUIREMEMT: Robot code shall have useful comments to help programaers know what is important about the code they are using
