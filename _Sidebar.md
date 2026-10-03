@@ -1,7 +1,7 @@
 [Home](home)
 
 # Coding
-* [Requirements](Requirements Document)
+* [Requirements](Requirements-Document)
 * [Coding](coding)
 * [Tools](tools)
 
