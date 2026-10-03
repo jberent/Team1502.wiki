@@ -14,7 +14,7 @@
 1. REQUIREMEMT: Maintain a source repository with revision history
 1. REQUIREMEMT: ['git'](coding/Source-Control.md#git) shall be our source control system
 1. REQUIREMEMT: ['GitHub'](coding/Source-Control.md#github-integration) shall host our source control repository
-1. REQUIREMEMT: Tthe current branch and commit shall be recorded on the robot and in the data when being deployed
+1. REQUIREMEMT: The current branch and commit shall be recorded on the robot and in the data when being deployed
 
 # ROBOT CODE
 1. REQUIREMENT: WPI's version of [Visual Studio Code](coding/wpilib/wpilib.md#wpilib-vscode) ("vscode") shall be our code editor 
@@ -26,6 +26,26 @@
 1. REQUIREMEMT: Robot code shall avoid anti-patterns (speghetti-code, tight-coupling)
 1. REQUIREMEMT: Robot code subsystems and classes should focus on one responsibility
 1. REQUIREMEMT: Robot code subsystems shall provide `Commands` to execute the behavior the subsytems is reposible for
+```
+\src
+    \main\java\frc
+        \swervedrive
+            \chassis
+            \gyro
+        \vision
+            \cameras
+            \cameras
+        \arm1
+        \arm2
+        
+
+        \commands
+        \subsytems
+            \subsytem1
+            \subsytem2
+    \test\java\frc
+        \subsytem1 - tests
+```
 
 ## Java
 1. REQUIREMEMT: [Java](coding/java.md) shall be our robot programming language
@@ -64,6 +84,8 @@
     * LEDs
 
 # DRIVER STATION
+Elastic
+AdvantageScope
 
 Composition of the team
 responsibilities
@@ -76,6 +98,15 @@ accelerated lifecycle
 code hygiene
 source control, branch, PRs
 
+main
+pr/add-path2
+
+comp/first
+comp/second
+pr/work-item-special-1
+alicia/work-item-special-1
+alicia/workitem2
+
 FRC
 wpilib - examples, howtos, code library
 
@@ -85,3 +116,26 @@ parts of robot program
 
 Documents v wiki
 wiki should live on DS and help with code and electronics issues, e.g., led blink codes
+
+PathPlanner
+ - structure, naming conventions
+ - command support
+
+Systems Check
+
+# PathPlanner
+
+## Naming
+* Name a path with a Startpos., Defining Factor, Path Number
+    * Example: LeftTwoPass1 or CenterGround4
+* Name a link with a End, PathName or Location of Pos.
+    * Example: EndLeftTwoPass1 or RightClimbPos 
+
+## Do
+* Make plans for the nameing convenes at the beging of the season
+* Put everthing in folder. Each auto has a folder.
+
+## Do not
+* Don't duplicate path
+* Don't put version number on anything. Example Week1CompAuto
+* Don't put auto in robot container until it is ready to test.

@@ -77,7 +77,7 @@ public void start(double speed) { // this returns void, but has a non-empty para
 }  
 
 public Command stopCommand() {
-     return this.runOnce(this :: stop); // syntax of a "method reference"
+     return this.runOnce(this::stop); // syntax of a "method reference"
 }
     
 public Command stopCommand() {
