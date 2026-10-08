@@ -4,6 +4,8 @@ Welcome to the Team1502 wiki!
 # Coding
 * [Requirements Document](Requirements-Document)
 * [Coding](coding)
+    * [Subsystems](subsystems)
+    * [Commands](commands)
 * [Tools](tools)
 
 # Hardware

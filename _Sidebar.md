@@ -1,7 +1,7 @@
 [Home](home)
 
 # Coding
-* [Requirements](Requirements-Document)
+* [Requirements Document](Requirements-Document)
 * [Coding](coding)
 * [Tools](tools)
 
@@ -10,8 +10,8 @@
 * [Diagnostics](spark-max-indicators)
 
 # PLANS
-* [Programming Mentor Outline](outline)
-* [Programming Mentor Overview](overview)
+* [Programming Mentor Outline](Programming-Mentor-Outline)
+* [Programming Mentor Overview](Programming-Mentor-Overview)
 
 # PROPOSALS
-* [Hardware Configuration Control](configuration)
+* [Hardware Configuration Control](Hardware-Configuration-Management)
