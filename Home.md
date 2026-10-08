@@ -11,8 +11,8 @@ Welcome to the Team1502 wiki!
 * [Diagnostics](spark-max-indicators)
 
 # PLANS
-* [Programming Mentor Outline](outline)
-* [Programming Mentor Overview](overview)
+* [Programming Mentor Outline](Programming-Mentor-Outline)
+* [Programming Mentor Overview](Programming-Mentor-Overview)
 
 # PROPOSALS
-* [Hardware Configuration Control](configuration)
+* [Hardware Configuration Control](Hardware-Configuration-Management)

@@ -46,7 +46,7 @@ The Robot Configuration Model will contain information including, but not limite
 * a Device Power Profile (e.g., power, peak-power)
 * the Device CAN ID
 * the PDP channel, if applicable
-* the PDP Fuze Amp rating
+* the PDP fuse Amp rating
 * applicable ports and IP addresses
 * the Radio name
 
@@ -95,7 +95,7 @@ NOTE: The best way to program this and present it to programmers in a reusable a
 The sample divides the model into three parts:
 * Structure -- logical/physical/electrical arrangement of the structure in code 
 * CAN -- assignments (where the defaults are not used?)
-* PDP -- channels and fuzes
+* PDP -- channels and fuses
 
 STRUCTURE
 ```java
@@ -168,20 +168,20 @@ POWER DISTRIBUTION HUB
 .PDP("PDH", pdp -> pdp
     // LEFT SIDE                                RIGHT SIDE
     //================================          ======================================
-    .Ch(channel:10, fuze:30, "DC-DC")           .Ch(channel:9, fuze:10, "PCM")
+    .Ch(channel:10, fuse:30, "DC-DC")           .Ch(channel:9, fuse:10, "PCM")
     .Ch(channel:11)                             .Ch(channel:8)
-    .Ch(channel:12, fuze:30, "MPM-RIGHT")       .Ch(channel:7)
-    .Ch(channel:13, fuze:30, "MPM-LEFT")        .Ch(channel:6)
-    .Ch(channel:14, fuze:40, "ARM-GRIPPER")     .Ch(channel:5)
-    .Ch(channel:15, fuze:40, "ARM-FOLLOW")      .Ch(channel:4, fuze:40, "ARM-LEAD")
-    .Ch(channel:16, fuze:40, "DRIVE-REAR-LEFT") .Ch(channel:3, fuze:40, "DRIVE-FRONT-RIGHT")
-    .Ch(channel:17, fuze:40, "TURN-REAR-LEFT")  .Ch(channel:2, fuze:40, "TURN-FRONT-RIGHT")
-    .Ch(channel:18, fuze:40, "DRIVE-REAR-RIGHT").Ch(channel:1, fuze:40, "DRIVE-FRONT-LEFT")
-    .Ch(channel:19, fuze:40, "TURN-REAR-RIGHT") .Ch(channel:0, fuze:40, "TURN-FRONT-LEFT")
+    .Ch(channel:12, fuse:30, "MPM-RIGHT")       .Ch(channel:7)
+    .Ch(channel:13, fuse:30, "MPM-LEFT")        .Ch(channel:6)
+    .Ch(channel:14, fuse:40, "ARM-GRIPPER")     .Ch(channel:5)
+    .Ch(channel:15, fuse:40, "ARM-FOLLOW")      .Ch(channel:4, fuse:40, "ARM-LEAD")
+    .Ch(channel:16, fuse:40, "DRIVE-REAR-LEFT") .Ch(channel:3, fuse:40, "DRIVE-FRONT-RIGHT")
+    .Ch(channel:17, fuse:40, "TURN-REAR-LEFT")  .Ch(channel:2, fuse:40, "TURN-FRONT-RIGHT")
+    .Ch(channel:18, fuse:40, "DRIVE-REAR-RIGHT").Ch(channel:1, fuse:40, "DRIVE-FRONT-LEFT")
+    .Ch(channel:19, fuse:40, "TURN-REAR-RIGHT") .Ch(channel:0, fuse:40, "TURN-FRONT-LEFT")
 
-    .Ch(channel:20, fuze:10, "RIO") // + LEDs?
-    .Ch(channel:21, fuze:10, "RADIO-POWER-MODULE") // these two are
-    .Ch(channel:22, fuze:10, "RADIO-BARREL-JACK") // redundant power sources
+    .Ch(channel:20, fuse:10, "RIO") // + LEDs?
+    .Ch(channel:21, fuse:10, "RADIO-POWER-MODULE") // these two are
+    .Ch(channel:22, fuse:10, "RADIO-BARREL-JACK") // redundant power sources
     .Ch(channel:22) // switchable
 )
 ```
