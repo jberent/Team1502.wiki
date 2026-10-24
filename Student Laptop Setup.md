@@ -11,7 +11,20 @@ Users
     \
     Public
         \
-        FRC
+        wpilib - FRC Tools etc
+            \
+            2026 - WPI VisualStudioCode
+            2027 etc
+        FRC  - student project area
+            \
+            frcteam1502 -- things in [frc team 1502 gihub](https://github.com/frcteam1502?tab=repositories)
+                \
+                2026
+                2027
+                2028
+                    \
+                    Game
+                    Kitbot
 
 
 ```pwsh

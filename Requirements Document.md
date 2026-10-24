@@ -78,12 +78,42 @@
     * RadioSignalLight
     * EthernetSwitch
     * TimeOfFlight
-    * Compressor
-    * LimeLight
-    * RaspberryPi
+    * Compressor, PCM
+    * Limelight smart camera
+    * RaspberryPi - cameras
     * LEDs
+## MECHANISM
+1. REQUIREMENT: An inventory of common mechanisms will be available to add to the configuration
 
 # DRIVER STATION
+1. REQUIREMEMT: Driver Station shall have Systems Check capability
+1. REQUIREMEMT: Driver Station shall have offline diagnostic instructions
+1. REQUIREMEMT: Driver Station shall have offline robot coding reference material 
+1. REQUIREMEMT: Driver Station shall have offline robot coding procedures and examples
+
+# [PathPlanner](Path-Planning#PathPlanner)
+1. REQUIREMEMT: Name a path with a Startpos., Defining Factor, Path Number
+1. REQUIREMEMT: Name a link with a End, PathName or Location of Pos.
+1. REQUIREMEMT: Do make plans for the nameing convenes at the beging of the season
+1. REQUIREMEMT: Do put everthing in folder. Each auto has a folder.
+1. REQUIREMEMT: Don't duplicate path
+1. REQUIREMEMT: Don't put version number on anything. Example Week1CompAuto
+1. REQUIREMEMT: Don't put auto in robot container until it is ready to test.
+
+# [Vision](subsystems#vision)
+1. REQUIREMEMT: DO Point cameras towards relevent vision targets!
+1. REQUIREMEMT: DO Choose a well-defined mounting location
+1. REQUIREMEMT: DO Include multiple cameras for different situations
+1. REQUIREMEMT: DO Consider using a variety of camera types
+1. REQUIREMEMT: DON'T Focus on maximzing FOV
+1. REQUIREMEMT: DON'T Mount to a moving location (unless absolutely necessary)
+1. REQUIREMEMT: DON'T Design an overly-rigid mount
+1. REQUIREMEMT: DON'T Make access for maintenance an afterthought
+
+# [Logging](subsytems#logging)
+1. REQUIREMEMT: All inputs will be logged for replay and investigations
+
+# TODO
 Elastic
 AdvantageScope
 
@@ -99,13 +129,6 @@ code hygiene
 source control, branch, PRs
 
 main
-pr/add-path2
-
-comp/first
-comp/second
-pr/work-item-special-1
-alicia/work-item-special-1
-alicia/workitem2
 
 FRC
 wpilib - examples, howtos, code library
@@ -117,25 +140,3 @@ parts of robot program
 Documents v wiki
 wiki should live on DS and help with code and electronics issues, e.g., led blink codes
 
-PathPlanner
- - structure, naming conventions
- - command support
-
-Systems Check
-
-# PathPlanner
-
-## Naming
-* Name a path with a Startpos., Defining Factor, Path Number
-    * Example: LeftTwoPass1 or CenterGround4
-* Name a link with a End, PathName or Location of Pos.
-    * Example: EndLeftTwoPass1 or RightClimbPos 
-
-## Do
-* Make plans for the nameing convenes at the beging of the season
-* Put everthing in folder. Each auto has a folder.
-
-## Do not
-* Don't duplicate path
-* Don't put version number on anything. Example Week1CompAuto
-* Don't put auto in robot container until it is ready to test.
