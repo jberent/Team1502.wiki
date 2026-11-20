@@ -20,6 +20,7 @@ DO
 * Choose a well-defined mounting location
 * Include multiple cameras for different situations
 * Consider using a variety of camera types
+
 DO NOT
 * Focus on maximzing FOV
 * Mount to a moving location (unless absolutely necessary)
