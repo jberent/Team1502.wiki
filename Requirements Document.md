@@ -9,7 +9,6 @@
     * Our robot source files shall be used on testing/prototyping bots only
 
 
-
 # SOURCE CONTROL
 1. REQUIREMEMT: Maintain a source repository with revision history
 1. REQUIREMEMT: ['git'](Source-Control#git) shall be our source control system
@@ -26,26 +25,6 @@
 1. REQUIREMEMT: Robot code shall avoid anti-patterns (speghetti-code, tight-coupling)
 1. REQUIREMEMT: Robot code subsystems and classes should focus on one responsibility
 1. REQUIREMEMT: Robot code subsystems shall provide `Commands` to execute the behavior the subsytems is reposible for
-```
-\src
-    \main\java\frc
-        \swervedrive
-            \chassis
-            \gyro
-        \vision
-            \cameras
-            \cameras
-        \arm1
-        \arm2
-        
-
-        \commands
-        \subsytems
-            \subsytem1
-            \subsytem2
-    \test\java\frc
-        \subsytem1 - tests
-```
 
 ## Java
 1. REQUIREMEMT: [Java](java) shall be our robot programming language
@@ -82,6 +61,7 @@
     * Limelight smart camera
     * RaspberryPi - cameras
     * LEDs
+
 ## MECHANISM
 1. REQUIREMENT: An inventory of common mechanisms will be available to add to the configuration
 
@@ -112,31 +92,4 @@
 
 # [Logging](subsytems#logging)
 1. REQUIREMEMT: All inputs will be logged for replay and investigations
-
-# TODO
-Elastic
-AdvantageScope
-
-Composition of the team
-responsibilities
-
-Best practices
-Coding
-git
-Java
-accelerated lifecycle
-code hygiene
-source control, branch, PRs
-
-main
-
-FRC
-wpilib - examples, howtos, code library
-
-tdlib
-structure of robot program
-parts of robot program
-
-Documents v wiki
-wiki should live on DS and help with code and electronics issues, e.g., led blink codes
 
