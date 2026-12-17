@@ -1,5 +1,14 @@
+
+1. REQUIREMEMT: Robot code shall follow Java programming conventions
+1. REQUIREMEMT: Robot code shall be formatted properly to enhance readability and ease code inspection
+
 # CLI
 
+# Conventions
+SCREAMING_SNEK_CASE!
+
+# Formatting
+spotless?
 
 # Document
 kTen = 10;

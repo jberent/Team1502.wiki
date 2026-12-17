@@ -22,14 +22,14 @@
 1. REQUIREMEMT: Robot code shall be tested
 1. REQUIREMEMT: Robot code shall run the 'periodic' in less than 20ms
 1. REQUIREMEMT: Robot code shall keep heap allocations small during 'periodic'
-1. REQUIREMEMT: Robot code shall avoid anti-patterns (speghetti-code, tight-coupling)
+1. REQUIREMEMT: Robot code shall avoid anti-patterns (spaghetti-code, tight-coupling)
 1. REQUIREMEMT: Robot code subsystems and classes should focus on one responsibility
 1. REQUIREMEMT: Robot code subsystems shall provide `Commands` to execute the behavior the subsytems is reposible for
 
 ## Java
 1. REQUIREMEMT: [Java](java) shall be our robot programming language
-1. REQUIREMEMT: Robot code shall follow Java programming conventions
-1. REQUIREMEMT: Robot code shall be formatted properly to enhance readability and ease code inspection
+1. REQUIREMEMT: Robot code shall follow Java programming [conventions](java#conventions)
+1. REQUIREMEMT: Robot code shall be [formatted](java#formatting) properly to enhance readability and ease code inspection
 1. REQUIREMEMT: Robot code shall have useful comments to help programaers know what is important about the code they are using
 
 # ROBOT CONFIGURATION
